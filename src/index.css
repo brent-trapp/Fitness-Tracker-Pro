@@ -45,3 +45,7 @@ ol {
 p[role="alert"] {
   color: red;
 }
+
+td {
+  text-align: center;
+}
